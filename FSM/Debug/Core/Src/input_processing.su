@@ -1,0 +1,5 @@
+input_processing.c:4:6:fsm_for_input_processing	24	static
+input_processing.c:74:6:fsm_traffic_light	16	static
+input_processing.c:110:6:set_traffic_lights	24	static
+input_processing.c:119:6:set_all_leds_off	16	static
+input_processing.c:123:6:update_led_buffer	4	static
